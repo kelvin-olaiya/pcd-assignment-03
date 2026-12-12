@@ -1,6 +1,6 @@
 services:
   rabbitmq-service:
-    image: rabbitmq:3-management
+    image: rabbitmq:4-management
     restart: always
     ports:
       - "5672:5672"   # the port RabbitMQ will listen on
